@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <g id="flower" fill="none" stroke="#d3a45d" stroke-width=".75">
+      <path d="M0-50L12-30L36-36L30-12L50 0L30 12L36 36L12 30L0 50L-12 30L-36 36L-30 12L-50 0L-30-12L-36-36L-12-30Z"/>
+      <path d="M0-36L10-23L25-25L23-10L36 0L23 10L25 25L10 23L0 36L-10 23L-25 25L-23 10L-36 0L-23-10L-25-25L-10-23Z"/>
+      <path d="M0-17L5-7L15-7L9 2L12 12L0 8L-12 12L-9 2L-15-7L-5-7Z"/>
+    </g>
+    <pattern id="weave" width="100" height="100" patternUnits="userSpaceOnUse">
+      <use href="#flower" x="50" y="50"/>
+      <path d="M0 0L14 14L27 11L24 24L11 27L14 14M100 0L86 14L73 11L76 24L89 27L86 14M0 100L14 86L27 89L24 76L11 73L14 86M100 100L86 86L73 89L76 76L89 73L86 86" fill="none" stroke="#d3a45d" stroke-width=".75"/>
+    </pattern>
+  </defs>
+  <path fill="url(#weave)" d="M0 0h200v200H0z"/>
+</svg>
